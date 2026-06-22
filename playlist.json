@@ -1,0 +1,560 @@
+[
+  {
+    "track": "01",
+    "filename": "01_Al-Fatihah_1-7_and_Al-Baqarah_1-61.mp3",
+    "title_en": "Al-Fatihah (1-7) and Al-Baqarah (1-61)",
+    "title_ar": "سورة الفاتحة (1-7) و سورة البقرة (1-61)",
+    "duration_seconds": 1777.650068,
+    "duration_str": "29:37",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/01_Al-Fatihah_1-7_and_Al-Baqarah_1-61.mp3"
+  },
+  {
+    "track": "02",
+    "filename": "02_Al-Baqarah_62-112.mp3",
+    "title_en": "Al-Baqarah (62-112)",
+    "title_ar": "سورة البقرة (62-112)",
+    "duration_seconds": 1762.487438,
+    "duration_str": "29:22",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/02_Al-Baqarah_62-112.mp3"
+  },
+  {
+    "track": "03",
+    "filename": "03_Al-Baqarah_113-171.mp3",
+    "title_en": "Al-Baqarah (113-171)",
+    "title_ar": "سورة البقرة (113-171)",
+    "duration_seconds": 1810.692063,
+    "duration_str": "30:10",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/03_Al-Baqarah_113-171.mp3"
+  },
+  {
+    "track": "04",
+    "filename": "04_Al-Baqarah_172-217.mp3",
+    "title_en": "Al-Baqarah (172-217)",
+    "title_ar": "سورة البقرة (172-217)",
+    "duration_seconds": 1827.131791,
+    "duration_str": "30:27",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/04_Al-Baqarah_172-217.mp3"
+  },
+  {
+    "track": "05",
+    "filename": "05_Al-Baqarah_218-255.mp3",
+    "title_en": "Al-Baqarah (218-255)",
+    "title_ar": "سورة البقرة (218-255)",
+    "duration_seconds": 1740.498141,
+    "duration_str": "29:00",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/05_Al-Baqarah_218-255.mp3"
+  },
+  {
+    "track": "06",
+    "filename": "06_Al-Baqarah_256-286_and_Al-Imran_1-18.mp3",
+    "title_en": "Al-Baqarah (256-286) and Al-Imran (1-18)",
+    "title_ar": "سورة البقرة (256-286) و سورة آل عمران (1-18)",
+    "duration_seconds": 1804.283356,
+    "duration_str": "30:04",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/06_Al-Baqarah_256-286_and_Al-Imran_1-18.mp3"
+  },
+  {
+    "track": "07",
+    "filename": "07_Al-Imran_19-78.mp3",
+    "title_en": "Al-Imran (19-78)",
+    "title_ar": "سورة آل عمران (19-78)",
+    "duration_seconds": 1687.974603,
+    "duration_str": "28:07",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/07_Al-Imran_19-78.mp3"
+  },
+  {
+    "track": "08",
+    "filename": "08_Al-Imran_79-148.mp3",
+    "title_en": "Al-Imran (79-148)",
+    "title_ar": "سورة آل عمران (79-148)",
+    "duration_seconds": 1851.582404,
+    "duration_str": "30:51",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/08_Al-Imran_79-148.mp3"
+  },
+  {
+    "track": "09",
+    "filename": "09_Al-Imran_149-200_and_An-Nisa_1-6.mp3",
+    "title_en": "Al-Imran (149-200) and An-Nisa (1-6)",
+    "title_ar": "سورة آل عمران (149-200) و سورة النساء (1-6)",
+    "duration_seconds": 1709.453061,
+    "duration_str": "28:29",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/09_Al-Imran_149-200_and_An-Nisa_1-6.mp3"
+  },
+  {
+    "track": "10",
+    "filename": "10_An-Nisa_7-63.mp3",
+    "title_en": "An-Nisa (7-63)",
+    "title_ar": "سورة النساء (7-63)",
+    "duration_seconds": 1803.400998,
+    "duration_str": "30:03",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/10_An-Nisa_7-63.mp3"
+  },
+  {
+    "track": "11",
+    "filename": "11_An-Nisa_64-130.mp3",
+    "title_en": "An-Nisa (64-130)",
+    "title_ar": "سورة النساء (64-130)",
+    "duration_seconds": 1769.430204,
+    "duration_str": "29:29",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/11_An-Nisa_64-130.mp3"
+  },
+  {
+    "track": "12",
+    "filename": "12_An-Nisa_131_and_Al-Maidah_1-5.mp3",
+    "title_en": "An-Nisa 131 and Al-Maidah (1-5)",
+    "title_ar": "سورة النساء 131 و سورة المائدة (1-5)",
+    "duration_seconds": 1735.273651,
+    "duration_str": "28:55",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/12_An-Nisa_131_and_Al-Maidah_1-5.mp3"
+  },
+  {
+    "track": "13",
+    "filename": "13_Al-Maidah_6-53.mp3",
+    "title_en": "Al-Maidah (6-53)",
+    "title_ar": "سورة المائدة (6-53)",
+    "duration_seconds": 1796.89941,
+    "duration_str": "29:56",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/13_Al-Maidah_6-53.mp3"
+  },
+  {
+    "track": "14",
+    "filename": "14_Al-Maidah_54-111.mp3",
+    "title_en": "Al-Maidah (54-111)",
+    "title_ar": "سورة المائدة (54-111)",
+    "duration_seconds": 1792.719819,
+    "duration_str": "29:52",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/14_Al-Maidah_54-111.mp3"
+  },
+  {
+    "track": "15",
+    "filename": "15_Al-Maidah_112-120_and_Al-Anam_1-58.mp3",
+    "title_en": "Al-Maidah (112-120) and Al-Anam (1-58)",
+    "title_ar": "سورة المائدة (112-120) و سورة الأنعام (1-58)",
+    "duration_seconds": 1687.881723,
+    "duration_str": "28:07",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/15_Al-Maidah_112-120_and_Al-Anam_1-58.mp3"
+  },
+  {
+    "track": "16",
+    "filename": "16_Al-Anam_59-127.mp3",
+    "title_en": "Al-Anam (59-127)",
+    "title_ar": "سورة الأنعام (59-127)",
+    "duration_seconds": 1822.046621,
+    "duration_str": "30:22",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/16_Al-Anam_59-127.mp3"
+  },
+  {
+    "track": "17",
+    "filename": "17_Al-Anam_128-165_and_Al-Araf_1-35.mp3",
+    "title_en": "Al-Anam (128-165) and Al-Araf (1-35)",
+    "title_ar": "سورة الأنعام (128-165) و سورة الأعراف (1-35)",
+    "duration_seconds": 1753.199456,
+    "duration_str": "29:13",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/17_Al-Anam_128-165_and_Al-Araf_1-35.mp3"
+  },
+  {
+    "track": "18",
+    "filename": "18_Al-Araf_36-103.mp3",
+    "title_en": "Al-Araf (36-103)",
+    "title_ar": "سورة الأعراف (36-103)",
+    "duration_seconds": 1769.732063,
+    "duration_str": "29:29",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/18_Al-Araf_36-103.mp3"
+  },
+  {
+    "track": "19",
+    "filename": "19_Al-Araf_104-177.mp3",
+    "title_en": "Al-Araf (104-177)",
+    "title_ar": "سورة الأعراف (104-177)",
+    "duration_seconds": 1797.781769,
+    "duration_str": "29:57",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/19_Al-Araf_104-177.mp3"
+  },
+  {
+    "track": "20",
+    "filename": "20_Al-Araf_178-206_and_Al-Anfal_1-44.mp3",
+    "title_en": "Al-Araf (178-206) and Al-Anfal (1-44)",
+    "title_ar": "سورة الأعراف (178-206) و سورة الأنفال (1-44)",
+    "duration_seconds": 1659.808798,
+    "duration_str": "27:39",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/20_Al-Araf_178-206_and_Al-Anfal_1-44.mp3"
+  },
+  {
+    "track": "21",
+    "filename": "21_Al-Anfal_45-75_and_At-Tawbah_1-35.mp3",
+    "title_en": "Al-Anfal (45-75) and At-Tawbah (1-35)",
+    "title_ar": "سورة الأنفال (45-75) و سورة التوبة (1-35)",
+    "duration_seconds": 1809.136327,
+    "duration_str": "30:09",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/21_Al-Anfal_45-75_and_At-Tawbah_1-35.mp3"
+  },
+  {
+    "track": "22",
+    "filename": "22_At-Tawbah_36-103.mp3",
+    "title_en": "At-Tawbah (36-103)",
+    "title_ar": "سورة التوبة (36-103)",
+    "duration_seconds": 1784.523175,
+    "duration_str": "29:44",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/22_At-Tawbah_36-103.mp3"
+  },
+  {
+    "track": "23",
+    "filename": "23_At-Tawbah_104-129_and_Yunus_1-36.mp3",
+    "title_en": "At-Tawbah (104-129) and Yunus (1-36)",
+    "title_ar": "سورة التوبة (104-129) و سورة يونس (1-36)",
+    "duration_seconds": 1725.962449,
+    "duration_str": "28:45",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/23_At-Tawbah_104-129_and_Yunus_1-36.mp3"
+  },
+  {
+    "track": "24",
+    "filename": "24_Yunus_37-109_and_Hud_1-8.mp3",
+    "title_en": "Yunus (37-109) and Hud (1-8)",
+    "title_ar": "سورة يونس (37-109) و سورة هود (1-8)",
+    "duration_seconds": 1776.69805,
+    "duration_str": "29:36",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/24_Yunus_37-109_and_Hud_1-8.mp3"
+  },
+  {
+    "track": "25",
+    "filename": "25_Hud_9-83.mp3",
+    "title_en": "Hud (9-83)",
+    "title_ar": "سورة هود (9-83)",
+    "duration_seconds": 1814.012517,
+    "duration_str": "30:14",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/25_Hud_9-83.mp3"
+  },
+  {
+    "track": "26",
+    "filename": "26_Hud_84-123_and_Yusuf_1-35.mp3",
+    "title_en": "Hud (84-123) and Yusuf (1-35)",
+    "title_ar": "سورة هود (84-123) و سورة يوسف (1-35)",
+    "duration_seconds": 1636.913923,
+    "duration_str": "27:16",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/26_Hud_84-123_and_Yusuf_1-35.mp3"
+  },
+  {
+    "track": "27",
+    "filename": "27_Yusuf_36-101.mp3",
+    "title_en": "Yusuf (36-101)",
+    "title_ar": "سورة يوسف (36-101)",
+    "duration_seconds": 1688.253243,
+    "duration_str": "28:08",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/27_Yusuf_36-101.mp3"
+  },
+  {
+    "track": "28",
+    "filename": "28_Yusuf_102-111_and_Ar-Rad_and_Ibrahim_1-11.mp3",
+    "title_en": "Yusuf (102-111) and Ar-Rad and Ibrahim (1-11)",
+    "title_ar": "سورة يوسف (102-111) و سورة الرعد و سورة إبراهيم (1-11)",
+    "duration_seconds": 1690.319819,
+    "duration_str": "28:10",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/28_Yusuf_102-111_and_Ar-Rad_and_Ibrahim_1-11.mp3"
+  },
+  {
+    "track": "29",
+    "filename": "29_Ibrahim_12-52_and_Al-Hijr.mp3",
+    "title_en": "Ibrahim (12-52) and Al-Hijr",
+    "title_ar": "سورة إبراهيم (12-52) و سورة الحجر",
+    "duration_seconds": 1652.355193,
+    "duration_str": "27:32",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/29_Ibrahim_12-52_and_Al-Hijr.mp3"
+  },
+  {
+    "track": "30",
+    "filename": "30_An-Nahl_1-97.mp3",
+    "title_en": "An-Nahl (1-97)",
+    "title_ar": "سورة النحل (1-97)",
+    "duration_seconds": 1723.988753,
+    "duration_str": "28:43",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/30_An-Nahl_1-97.mp3"
+  },
+  {
+    "track": "31",
+    "filename": "31_An-Nahl_98-128_and_Al-Isra_1-81.mp3",
+    "title_en": "An-Nahl (98-128) and Al-Isra (1-81)",
+    "title_ar": "سورة النحل (98-128) و سورة الإسراء (1-81)",
+    "duration_seconds": 1873.014422,
+    "duration_str": "31:13",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/31_An-Nahl_98-128_and_Al-Isra_1-81.mp3"
+  },
+  {
+    "track": "32",
+    "filename": "32_Al-Isra_82-111_and_Al-Kahf_1-57.mp3",
+    "title_en": "Al-Isra (82-111) and Al-Kahf (1-57)",
+    "title_ar": "سورة الإسراء (82-111) و سورة الكهف (1-57)",
+    "duration_seconds": 1794.205896,
+    "duration_str": "29:54",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/32_Al-Isra_82-111_and_Al-Kahf_1-57.mp3"
+  },
+  {
+    "track": "33",
+    "filename": "33_Al-Kahf_58-110_and_Maryam_1-75.mp3",
+    "title_en": "Al-Kahf (58-110) and Maryam (1-75)",
+    "title_ar": "سورة الكهف (58-110) و سورة مريم (1-75)",
+    "duration_seconds": 1816.497052,
+    "duration_str": "30:16",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/33_Al-Kahf_58-110_and_Maryam_1-75.mp3"
+  },
+  {
+    "track": "34",
+    "filename": "34_Maryam_76-98_and_Ta-Ha_1-128.mp3",
+    "title_en": "Maryam (76-98) and Ta-Ha (1-128)",
+    "title_ar": "سورة مريم (76-98) و سورة طه (1-128)",
+    "duration_seconds": 1662.525533,
+    "duration_str": "27:42",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/34_Maryam_76-98_and_Ta-Ha_1-128.mp3"
+  },
+  {
+    "track": "35",
+    "filename": "35_Ta-Ha_129-135_and_Al-Anbiya_1-112.mp3",
+    "title_en": "Ta-Ha (129-135) and Al-Anbiya (1-112)",
+    "title_ar": "سورة طه (129-135) و سورة الأنبياء (1-112)",
+    "duration_seconds": 1851.187664,
+    "duration_str": "30:51",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/35_Ta-Ha_129-135_and_Al-Anbiya_1-112.mp3"
+  },
+  {
+    "track": "36",
+    "filename": "36_Al-Hajj_1-78.mp3",
+    "title_en": "Al-Hajj (1-78)",
+    "title_ar": "سورة الحج (1-78)",
+    "duration_seconds": 1652.192653,
+    "duration_str": "27:32",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/36_Al-Hajj_1-78.mp3"
+  },
+  {
+    "track": "37",
+    "filename": "37_Al-Muminun_1-118_and_An-Nur_1-20.mp3",
+    "title_en": "Al-Muminun (1-118) and An-Nur (1-20)",
+    "title_ar": "سورة المؤمنون (1-118) و سورة النور (1-20)",
+    "duration_seconds": 1783.849796,
+    "duration_str": "29:43",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/37_Al-Muminun_1-118_and_An-Nur_1-20.mp3"
+  },
+  {
+    "track": "38",
+    "filename": "38_An-Nur_21-64_and_Al-Furqan_1-20.mp3",
+    "title_en": "An-Nur (21-64) and Al-Furqan (1-20)",
+    "title_ar": "سورة النور (21-64) و سورة الفرقان (1-20)",
+    "duration_seconds": 1711.287438,
+    "duration_str": "28:31",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/38_An-Nur_21-64_and_Al-Furqan_1-20.mp3"
+  },
+  {
+    "track": "39",
+    "filename": "39_Al-Furqan_21-77_and_Ash-Shuara_1-140.mp3",
+    "title_en": "Al-Furqan (21-77) and Ash-Shuara (1-140)",
+    "title_ar": "سورة الفرقان (21-77) و سورة الشعراء (1-140)",
+    "duration_seconds": 1740.405261,
+    "duration_str": "29:00",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/39_Al-Furqan_21-77_and_Ash-Shuara_1-140.mp3"
+  },
+  {
+    "track": "40",
+    "filename": "40_Ash-Shuara_141-227_and_An-Naml_1-64.mp3",
+    "title_en": "Ash-Shuara (141-227) and An-Naml (1-64)",
+    "title_ar": "سورة الشعراء (141-227) و سورة النمل (1-64)",
+    "duration_seconds": 1661.225215,
+    "duration_str": "27:41",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/40_Ash-Shuara_141-227_and_An-Naml_1-64.mp3"
+  },
+  {
+    "track": "41",
+    "filename": "41_An-Naml_65-93_and_Al-Qasas_1-70.mp3",
+    "title_en": "An-Naml (65-93) and Al-Qasas (1-70)",
+    "title_ar": "سورة النمل (65-93) و سورة القصص (1-70)",
+    "duration_seconds": 1762.394558,
+    "duration_str": "29:22",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/41_An-Naml_65-93_and_Al-Qasas_1-70.mp3"
+  },
+  {
+    "track": "42",
+    "filename": "42_Al-Qasas_71-88_and_Al-Ankabut_and_Ar-Rum_1-11.mp3",
+    "title_en": "Al-Qasas (71-88) and Al-Ankabut and Ar-Rum (1-11)",
+    "title_ar": "سورة القصص (71-88) و سورة العنكبوت و سورة الروم (1-11)",
+    "duration_seconds": 1805.351474,
+    "duration_str": "30:05",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/42_Al-Qasas_71-88_and_Al-Ankabut_and_Ar-Rum_1-11.mp3"
+  },
+  {
+    "track": "43",
+    "filename": "43_Ar-Rum_12-60_and_Luqman_and_As-Sajdah_1-22.mp3",
+    "title_en": "Ar-Rum (12-60) and Luqman and As-Sajdah (1-22)",
+    "title_ar": "سورة الروم (12-60) و سورة لقمان و سورة السجدة (1-22)",
+    "duration_seconds": 1824.693696,
+    "duration_str": "30:24",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/43_Ar-Rum_12-60_and_Luqman_and_As-Sajdah_1-22.mp3"
+  },
+  {
+    "track": "44",
+    "filename": "44_As-Sajdah_23-30_and_Al-Ahzab_1-73.mp3",
+    "title_en": "As-Sajdah (23-30) and Al-Ahzab (1-73)",
+    "title_ar": "سورة السجدة (23-30) و سورة الأحزاب (1-73)",
+    "duration_seconds": 1766.876009,
+    "duration_str": "29:26",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/44_As-Sajdah_23-30_and_Al-Ahzab_1-73.mp3"
+  },
+  {
+    "track": "45",
+    "filename": "45_Saba_1-54_and_Fatir_1-37.mp3",
+    "title_en": "Saba (1-54) and Fatir (1-37)",
+    "title_ar": "سورة سبأ (1-54) و سورة فاطر (1-37)",
+    "duration_seconds": 1823.741678,
+    "duration_str": "30:23",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/45_Saba_1-54_and_Fatir_1-37.mp3"
+  },
+  {
+    "track": "46",
+    "filename": "46_Fatir_37-45_and_Ya-Sin_and_As-Saffat_1-74.mp3",
+    "title_en": "Fatir (37-45) and Ya-Sin and As-Saffat (1-74)",
+    "title_ar": "سورة فاطر (37-45) و سورة يس و سورة الصافات (1-74)",
+    "duration_seconds": 1712.471655,
+    "duration_str": "28:32",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/46_Fatir_37-45_and_Ya-Sin_and_As-Saffat_1-74.mp3"
+  },
+  {
+    "track": "47",
+    "filename": "47_As-Saffat_75-182_and_Sad_1-88.mp3",
+    "title_en": "As-Saffat (75-182) and Sad (1-88)",
+    "title_ar": "سورة الصافات (75-182) و سورة ص (1-88)",
+    "duration_seconds": 1668.98068,
+    "duration_str": "27:48",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/47_As-Saffat_75-182_and_Sad_1-88.mp3"
+  },
+  {
+    "track": "48",
+    "filename": "48_Az-Zumar_1-75_and_Ghafir_1-22.mp3",
+    "title_en": "Az-Zumar (1-75) and Ghafir (1-22)",
+    "title_ar": "سورة الزمر (1-75) و سورة غافر (1-22)",
+    "duration_seconds": 1752.595737,
+    "duration_str": "29:12",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/48_Az-Zumar_1-75_and_Ghafir_1-22.mp3"
+  },
+  {
+    "track": "49",
+    "filename": "49_Ghafir_23-85_and_Fussilat_1-38.mp3",
+    "title_en": "Ghafir (23-85) and Fussilat (1-38)",
+    "title_ar": "سورة غافر (23-85) و سورة فصلت (1-38)",
+    "duration_seconds": 1787.773968,
+    "duration_str": "29:47",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/49_Ghafir_23-85_and_Fussilat_1-38.mp3"
+  },
+  {
+    "track": "50",
+    "filename": "50_Fussilat_39-54_and_Ash-Shura_and_Az-Zukhruf_1-35.mp3",
+    "title_en": "Fussilat (39-54) and Ash-Shura and Az-Zukhruf (1-35)",
+    "title_ar": "سورة فصلت (39-54) و سورة الشورى و سورة الزخرف (1-35)",
+    "duration_seconds": 1824.531156,
+    "duration_str": "30:24",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/50_Fussilat_39-54_and_Ash-Shura_and_Az-Zukhruf_1-35.mp3"
+  },
+  {
+    "track": "51",
+    "filename": "51_Az-Zukhruf_36-89_and_Ad-Dukhan_and_Al-Jathiyah_and_Al-Ahqaf_1-14.mp3",
+    "title_en": "Az-Zukhruf (36-89) and Ad-Dukhan and Al-Jathiyah and Al-Ahqaf (1-14)",
+    "title_ar": "سورة الزخرف (36-89) و سورة الدخان و سورة الجاثية و سورة الأحقاف (1-14)",
+    "duration_seconds": 1801.729161,
+    "duration_str": "30:01",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/51_Az-Zukhruf_36-89_and_Ad-Dukhan_and_Al-Jathiyah_and_Al-Ahqaf_1-14.mp3"
+  },
+  {
+    "track": "52",
+    "filename": "52_Al-Ahqaf_15-35_and_Muhammad_and_Al-Fath_1-29.mp3",
+    "title_en": "Al-Ahqaf (15-35) and Muhammad and Al-Fath (1-29)",
+    "title_ar": "سورة الأحقاف (15-35) و سورة محمد و سورة الفتح (1-29)",
+    "duration_seconds": 1881.187846,
+    "duration_str": "31:21",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/52_Al-Ahqaf_15-35_and_Muhammad_and_Al-Fath_1-29.mp3"
+  },
+  {
+    "track": "53",
+    "filename": "53_Al-Hujurat_1-18_and_Qaf_and_Adh-Dhariyat_and_At-Tur_and_An-Najm_1-30.mp3",
+    "title_en": "Al-Hujurat (1-18) and Qaf and Adh-Dhariyat and At-Tur and An-Najm (1-30)",
+    "title_ar": "سورة الحجرات (1-18) و سورة ق و سورة الذاريات و سورة الطور و سورة النجم (1-30)",
+    "duration_seconds": 1860.638186,
+    "duration_str": "31:00",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/53_Al-Hujurat_1-18_and_Qaf_and_Adh-Dhariyat_and_At-Tur_and_An-Najm_1-30.mp3"
+  },
+  {
+    "track": "54",
+    "filename": "54_An-Najm_31-62_and_Al-Qamar_and_Ar-Rahman_and_Al-Waqiah_1-74.mp3",
+    "title_en": "An-Najm (31-62) and Al-Qamar and Ar-Rahman and Al-Waqiah (1-74)",
+    "title_ar": "سورة النجم (31-62) و سورة القمر و سورة الرحمن و سورة الواقعة (1-74)",
+    "duration_seconds": 1857.085533,
+    "duration_str": "30:57",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/54_An-Najm_31-62_and_Al-Qamar_and_Ar-Rahman_and_Al-Waqiah_1-74.mp3"
+  },
+  {
+    "track": "55",
+    "filename": "55_Al-Waqiah_75-96_and_Al-Hadid_and_Al-Mujadilah_and_Al-Hashr_1-7.mp3",
+    "title_en": "Al-Waqiah (75-96) and Al-Hadid and Al-Mujadilah and Al-Hashr (1-7)",
+    "title_ar": "سورة الواقعة (75-96) و سورة الحديد و سورة المجادلة و سورة الحشر (1-7)",
+    "duration_seconds": 1819.097687,
+    "duration_str": "30:19",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/55_Al-Waqiah_75-96_and_Al-Hadid_and_Al-Mujadilah_and_Al-Hashr_1-7.mp3"
+  },
+  {
+    "track": "56",
+    "filename": "56_Al-Hashr_8-24_and_Al-Mumtahanah_and_As-Saff_and_Al-Jumuah_and_Al-Munafiqun.mp3",
+    "title_en": "Al-Hashr (8-24) and Al-Mumtahanah and As-Saff and Al-Jumuah and Al-Munafiqun",
+    "title_ar": "سورة الحشر (8-24) و سورة الممتحنة و سورة الصف و سورة الجمعة و سورة المنافقون",
+    "duration_seconds": 1781.71356,
+    "duration_str": "29:41",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/56_Al-Hashr_8-24_and_Al-Mumtahanah_and_As-Saff_and_Al-Jumuah_and_Al-Munafiqun.mp3"
+  },
+  {
+    "track": "57",
+    "filename": "57_At-Taghabun_1-18_and_At-Talaq_and_At-Tahrim_and_Al-Mulk_and_Al-Qalam_1-33.mp3",
+    "title_en": "At-Taghabun (1-18) and At-Talaq and At-Tahrim and Al-Mulk and Al-Qalam (1-33)",
+    "title_ar": "سورة التغابن (1-18) و سورة الطلاق و سورة التحريم و سورة الملك و سورة القلم (1-33)",
+    "duration_seconds": 1780.482902,
+    "duration_str": "29:40",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/57_At-Taghabun_1-18_and_At-Talaq_and_At-Tahrim_and_Al-Mulk_and_Al-Qalam_1-33.mp3"
+  },
+  {
+    "track": "58",
+    "filename": "58_Al-Qalam_34-52_and_Al-Haqqah_and_Al-Maarij_and_Nuh_and_Al-Jinn.mp3",
+    "title_en": "Al-Qalam (34-52) and Al-Haqqah and Al-Maarij and Nuh and Al-Jinn",
+    "title_ar": "سورة القلم (34-52) و سورة الحاقة و سورة المعارج و سورة نوح و سورة الجن",
+    "duration_seconds": 1759.097324,
+    "duration_str": "29:19",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/58_Al-Qalam_34-52_and_Al-Haqqah_and_Al-Maarij_and_Nuh_and_Al-Jinn.mp3"
+  },
+  {
+    "track": "59",
+    "filename": "59_Al-Muzzammil_19-20_and_Al-Muddaththir_and_Al-Qiyamah_and_Al-Insan_and_Al-Mursalat.mp3",
+    "title_en": "Al-Muzzammil (19-20) and Al-Muddaththir and Al-Qiyamah and Al-Insan and Al-Mursalat",
+    "title_ar": "سورة المزمل (19-20) و سورة المدثر و سورة القيامة و سورة الإنسان و سورة المرسلات",
+    "duration_seconds": 1702.440635,
+    "duration_str": "28:22",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/59_Al-Muzzammil_19-20_and_Al-Muddaththir_and_Al-Qiyamah_and_Al-Insan_and_Al-Mursalat.mp3"
+  },
+  {
+    "track": "60",
+    "filename": "60_An-Naziat_and_Abasa_and_At-Takwir_and_Al-Infitar_and_Al-Mutaffifin_and_Al-Inshiqaq.mp3",
+    "title_en": "An-Naziat and Abasa and At-Takwir and Al-Infitar and Al-Mutaffifin and Al-Inshiqaq",
+    "title_ar": "سورة النازعات و سورة عبس و سورة التكوير و سورة الانفطار و سورة المطففين و سورة الانشقاق",
+    "duration_seconds": 1661.294875,
+    "duration_str": "27:41",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/60_An-Naziat_and_Abasa_and_At-Takwir_and_Al-Infitar_and_Al-Mutaffifin_and_Al-Inshiqaq.mp3"
+  },
+  {
+    "track": "61",
+    "filename": "61_Al-Ghashiyah_to_An-Nas_and_Dua.mp3",
+    "title_en": "Al-Ghashiyah to An-Nas and Dua",
+    "title_ar": "سورة الغاشية إلى سورة الناس و Dua",
+    "duration_seconds": 2019.091156,
+    "duration_str": "33:39",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/61_Al-Ghashiyah_to_An-Nas_and_Dua.mp3"
+  },
+  {
+    "track": "62",
+    "filename": "Maryam_1-98_to_Ta-Ha_1-16.mp3",
+    "title_en": "Maryam (1-98) to Ta-Ha (1-16)",
+    "title_ar": "سورة مريم (1-98) إلى سورة طه (1-16)",
+    "duration_seconds": 1275.216689,
+    "duration_str": "21:15",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/Maryam_1-98_to_Ta-Ha_1-16.mp3"
+  }
+]

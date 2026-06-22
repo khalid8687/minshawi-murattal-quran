@@ -1,0 +1,1988 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>المصحف المرتل — الشيخ محمد صديق المنشاوي | OLTANI</title>
+  
+  <meta name="description" content="استمع وحمل المصحف المرتل كاملاً للشيخ محمد صديق المنشاوي بجودة عالية بروابط مباشرة وتصميم مميز من أولتاني.">
+  <meta name="theme-color" content="#0a0a0f">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    /* Styling System matching oltani.com */
+    :root {
+      --blue-900: #0d2137;
+      --blue-800: #102e4a;
+      --blue-700: #143e61;
+      --blue-600: #1a5276;
+      --blue-500: #2980b9;
+      --blue-400: #3498db;
+      --blue-300: #5dade2;
+      --orange-600: #e8531e;
+      --orange-500: #f06529;
+      --orange-400: #f39c12;
+      --gray-950: #0a0a0f;
+      --gray-900: #111118;
+      --gray-800: #1a1a24;
+      --gray-700: #2a2a38;
+      --gray-600: #3d3d4e;
+      --gray-500: #5a5a6e;
+      --gray-400: #8888a0;
+      --gray-300: #b0b0c4;
+      --gray-100: #e8e8f0;
+      
+      --bg-primary: var(--gray-950);
+      --bg-secondary: var(--gray-900);
+      --bg-card: rgba(26, 26, 36, 0.8);
+      --text-primary: #fff;
+      --text-secondary: var(--gray-300);
+      --text-muted: var(--gray-400);
+      
+      --accent-primary: var(--blue-500);
+      --accent-secondary: var(--orange-600);
+      --gradient-brand: linear-gradient(135deg, var(--blue-500), var(--orange-600));
+      --gradient-brand-hover: linear-gradient(135deg, var(--blue-400), var(--orange-500));
+      --gradient-dark: linear-gradient(180deg, var(--gray-950) 0%, var(--gray-900) 100%);
+      --gradient-card: linear-gradient(145deg, rgba(41, 128, 185, 0.08), rgba(232, 83, 30, 0.05));
+      
+      --glass-bg: rgba(20, 20, 30, 0.7);
+      --glass-border: rgba(255, 255, 255, 0.08);
+      --glass-blur: 20px;
+      
+      --space-xs: .25rem;
+      --space-sm: .5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2rem;
+      --space-2xl: 3rem;
+      --space-3xl: 4rem;
+      
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --radius-xl: 28px;
+      --radius-full: 9999px;
+      
+      --shadow-sm: 0 2px 8px rgba(0,0,0,0.3);
+      --shadow-md: 0 4px 16px rgba(0,0,0,0.4);
+      --shadow-lg: 0 8px 32px rgba(0,0,0,0.5);
+      --shadow-xl: 0 16px 48px rgba(0,0,0,0.6);
+      --shadow-glow-blue: 0 0 30px rgba(41, 128, 185, 0.25);
+      
+      --transition-fast: .2s cubic-bezier(.4, 0, .2, 1);
+      --transition-base: .3s cubic-bezier(.4, 0, .2, 1);
+      --transition-slow: .5s cubic-bezier(.4, 0, .2, 1);
+      --transition-spring: .6s cubic-bezier(.34, 1.56, .64, 1);
+      
+      --max-width: 1200px;
+      --navbar-height: 80px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      min-height: 100vh;
+      font-family: 'Cairo', sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    body.lang-en {
+      font-family: 'Inter', sans-serif;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Layout Container */
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      padding: 0 var(--space-xl);
+      margin: 0 auto;
+    }
+
+    /* Glow Elements */
+    .bg-glow {
+      position: absolute;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(41, 128, 185, 0.08) 0%, rgba(232, 83, 30, 0.04) 50%, transparent 100%);
+      top: -200px;
+      left: 50%;
+      transform: translateX(-50%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Navbar styling matching oltani.com navbar */
+    .navbar {
+      height: var(--navbar-height);
+      z-index: 1000;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: var(--glass-bg);
+      backdrop-filter: blur(var(--glass-blur));
+      -webkit-backdrop-filter: blur(var(--glass-blur));
+      border-bottom: 1px solid var(--glass-border);
+      transition: all var(--transition-base);
+    }
+
+    .navbar__inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 100%;
+    }
+
+    .navbar__logo {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .navbar__logo-text {
+      font-size: 1.5rem;
+      font-weight: 800;
+      background: var(--gradient-brand);
+      -webkit-text-fill-color: transparent;
+      -webkit-background-clip: text;
+      background-clip: text;
+      letter-spacing: 0.5px;
+    }
+
+    .navbar__logo-sub {
+      font-size: 0.85rem;
+      font-weight: 400;
+      color: var(--text-muted);
+      border-right: 1px solid var(--glass-border);
+      padding-right: var(--space-sm);
+      margin-right: var(--space-xs);
+    }
+    
+    body.lang-en .navbar__logo-sub {
+      border-right: none;
+      border-left: 1px solid var(--glass-border);
+      padding-right: 0;
+      padding-left: var(--space-sm);
+      margin-right: 0;
+      margin-left: var(--space-xs);
+    }
+
+    .navbar__actions {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+    }
+
+    /* Lang toggle button */
+    .btn-lang {
+      display: flex;
+      align-items: center;
+      gap: var(--space-xs);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--radius-full);
+      border: 1px solid var(--glass-border);
+      color: var(--text-secondary);
+      background: rgba(255, 255, 255, 0.05);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all var(--transition-fast);
+    }
+
+    .btn-lang:hover {
+      border-color: var(--accent-primary);
+      color: var(--text-primary);
+      background: rgba(41, 128, 185, 0.15);
+      box-shadow: 0 0 15px rgba(41, 128, 185, 0.2);
+    }
+
+    /* Main layout spacing */
+    main {
+      margin-top: calc(var(--navbar-height) + var(--space-xl));
+      flex: 1;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Hero section */
+    .hero {
+      text-align: center;
+      margin-bottom: var(--space-3xl);
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+    .hero__badge {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      padding: var(--space-xs) var(--space-lg);
+      border-radius: var(--radius-full);
+      color: var(--blue-300);
+      background: rgba(41, 128, 185, 0.1);
+      border: 1px solid rgba(41, 128, 185, 0.25);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: var(--space-md);
+    }
+
+    .hero__title {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: var(--space-sm);
+    }
+
+    .hero__subtitle {
+      font-size: clamp(1rem, 2.5vw, 1.4rem);
+      font-weight: 600;
+      background: var(--gradient-brand);
+      -webkit-text-fill-color: transparent;
+      -webkit-background-clip: text;
+      background-clip: text;
+      margin-bottom: var(--space-md);
+    }
+
+    .hero__desc {
+      color: var(--text-secondary);
+      max-width: 650px;
+      margin: 0 auto;
+      font-size: 1rem;
+      font-weight: 300;
+    }
+
+    /* Search & Filter section */
+    .search-container {
+      max-width: 600px;
+      margin: 0 auto var(--space-2xl);
+      position: relative;
+      z-index: 10;
+    }
+
+    .search-box {
+      width: 100%;
+      position: relative;
+      background: var(--bg-card);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-lg);
+      transition: all var(--transition-base);
+    }
+
+    .search-box:focus-within {
+      border-color: var(--accent-primary);
+      box-shadow: var(--shadow-glow-blue);
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: var(--space-md) var(--space-xl);
+      padding-right: var(--space-3xl);
+      background: transparent;
+      border: none;
+      color: #fff;
+      font-family: inherit;
+      font-size: 1.05rem;
+      outline: none;
+    }
+
+    body.lang-en .search-box input {
+      padding-right: var(--space-xl);
+      padding-left: var(--space-3xl);
+    }
+
+    .search-box i {
+      position: absolute;
+      top: 50%;
+      right: var(--space-xl);
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      font-size: 1.2rem;
+      transition: color var(--transition-fast);
+    }
+
+    body.lang-en .search-box i {
+      right: auto;
+      left: var(--space-xl);
+    }
+
+    .search-box input:focus + i {
+      color: var(--accent-primary);
+    }
+
+    /* Quick Filter buttons */
+    .quick-filters {
+      display: flex;
+      justify-content: center;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+      margin-top: var(--space-md);
+    }
+
+    .filter-btn {
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--radius-full);
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--glass-border);
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all var(--transition-fast);
+    }
+
+    .filter-btn:hover, .filter-btn.active {
+      background: var(--gradient-brand);
+      border-color: transparent;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(41, 128, 185, 0.2);
+    }
+
+    /* Tracks Stats block */
+    .playlist-stats {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: var(--space-md);
+      padding: 0 var(--space-xs);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .playlist-stats span {
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    /* Tracks List */
+    .tracks-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      margin-bottom: var(--space-4xl);
+    }
+
+    .track-card {
+      background: var(--bg-card);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-lg);
+      padding: var(--space-md) var(--space-xl);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      transition: all var(--transition-base);
+      position: relative;
+      overflow: hidden;
+      backdrop-filter: blur(var(--glass-blur));
+      -webkit-backdrop-filter: blur(var(--glass-blur));
+    }
+
+    .track-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      right: 0;
+      width: 4px;
+      background: var(--gradient-brand);
+      opacity: 0;
+      transition: opacity var(--transition-fast);
+    }
+    
+    body.lang-en .track-card::before {
+      right: auto;
+      left: 0;
+    }
+
+    .track-card:hover {
+      border-color: rgba(41, 128, 185, 0.3);
+      box-shadow: var(--shadow-md), 0 4px 20px rgba(41, 128, 185, 0.05);
+      transform: translateY(-2px);
+    }
+
+    .track-card.active {
+      border-color: var(--accent-primary);
+      background: rgba(41, 128, 185, 0.08);
+      box-shadow: var(--shadow-md), 0 0 15px rgba(41, 128, 185, 0.1);
+    }
+
+    .track-card.active::before {
+      opacity: 1;
+    }
+
+    .track-card__left {
+      display: flex;
+      align-items: center;
+      gap: var(--space-lg);
+      flex: 1;
+    }
+
+    .track-card__number {
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--glass-border);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      transition: all var(--transition-fast);
+      flex-shrink: 0;
+    }
+
+    .track-card:hover .track-card__number,
+    .track-card.active .track-card__number {
+      background: var(--gradient-brand);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 4px 10px rgba(232, 83, 30, 0.2);
+    }
+
+    .track-card__info {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    .track-card__title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      transition: color var(--transition-fast);
+    }
+
+    .track-card.active .track-card__title {
+      color: var(--accent-primary);
+    }
+
+    .track-card__meta {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .track-card__meta i {
+      font-size: 0.8rem;
+    }
+
+    .track-card__meta span {
+      display: flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    .track-card__right {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+    }
+
+    /* Control buttons inside cards */
+    .btn-action {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid var(--glass-border);
+      background: rgba(255,255,255,0.03);
+      color: var(--text-secondary);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all var(--transition-fast);
+    }
+
+    .btn-action:hover {
+      background: var(--gradient-brand);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 4px 12px rgba(41, 128, 185, 0.3);
+      transform: scale(1.08);
+    }
+
+    .btn-play-card {
+      background: var(--gradient-brand);
+      color: #fff;
+      border-color: transparent;
+    }
+    
+    .btn-play-card:hover {
+      transform: scale(1.1);
+      box-shadow: 0 4px 15px rgba(232, 83, 30, 0.4);
+    }
+
+    .track-card.active .btn-play-card {
+      background: var(--accent-primary);
+    }
+
+    /* Global Sticky Player (Bottom) */
+    .sticky-player {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 1001;
+      background: rgba(10, 10, 15, 0.95);
+      border-top: 1px solid var(--glass-border);
+      backdrop-filter: blur(25px);
+      -webkit-backdrop-filter: blur(25px);
+      padding: var(--space-md) 0;
+      box-shadow: 0 -8px 32px rgba(0,0,0,0.6);
+      transform: translateY(110%);
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sticky-player.visible {
+      transform: translateY(0);
+    }
+
+    .player-progress {
+      position: absolute;
+      top: -3px;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: rgba(255,255,255,0.05);
+      cursor: pointer;
+      transition: height var(--transition-fast);
+    }
+
+    .player-progress:hover {
+      height: 6px;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: var(--gradient-brand);
+      position: relative;
+      border-radius: var(--radius-full);
+    }
+
+    .progress-bar::after {
+      content: "";
+      position: absolute;
+      right: -5px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 10px;
+      height: 10px;
+      background: #fff;
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--orange-500);
+      opacity: 0;
+      transition: opacity var(--transition-fast);
+    }
+
+    .player-progress:hover .progress-bar::after {
+      opacity: 1;
+    }
+
+    .player-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-xl);
+    }
+
+    /* Left info panel of player */
+    .player-track-info {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      width: 30%;
+    }
+
+    .player-track-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius-md);
+      background: var(--gradient-brand);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 1.1rem;
+      box-shadow: 0 4px 10px rgba(41, 128, 185, 0.3);
+      flex-shrink: 0;
+      animation: rotate-disc 6s linear infinite;
+      animation-play-state: paused;
+    }
+
+    .player-track-icon.playing {
+      animation-play-state: running;
+    }
+
+    @keyframes rotate-disc {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .player-track-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .player-track-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .player-track-desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Center controls panel of player */
+    .player-controls {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--space-xs);
+      flex: 1;
+    }
+
+    .control-buttons {
+      display: flex;
+      align-items: center;
+      gap: var(--space-lg);
+    }
+
+    .btn-control {
+      background: transparent;
+      border: none;
+      color: var(--text-secondary);
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: all var(--transition-fast);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+    }
+
+    .btn-control:hover {
+      color: var(--text-primary);
+      background: rgba(255,255,255,0.05);
+    }
+
+    .btn-control.active {
+      color: var(--accent-secondary);
+    }
+
+    .btn-play-pause {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: #fff;
+      color: var(--gray-950);
+      font-size: 1.25rem;
+      box-shadow: 0 4px 15px rgba(255,255,255,0.2);
+    }
+
+    .btn-play-pause:hover {
+      transform: scale(1.08);
+      background: #fff;
+      color: var(--gray-950);
+      box-shadow: 0 4px 20px rgba(255,255,255,0.4);
+    }
+
+    .time-indicators {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      width: 100%;
+      justify-content: center;
+    }
+
+    /* Right panels of player (Volume + extra) */
+    .player-right-panel {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: var(--space-lg);
+      width: 30%;
+    }
+
+    .volume-container {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .volume-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-secondary);
+      cursor: pointer;
+      font-size: 1rem;
+      transition: color var(--transition-fast);
+    }
+
+    .volume-btn:hover {
+      color: var(--text-primary);
+    }
+
+    .volume-slider {
+      width: 80px;
+      height: 4px;
+      background: rgba(255,255,255,0.1);
+      border-radius: var(--radius-full);
+      position: relative;
+      cursor: pointer;
+    }
+
+    .volume-bar {
+      height: 100%;
+      width: 70%;
+      background: var(--accent-primary);
+      border-radius: var(--radius-full);
+    }
+
+    /* Footer matching oltani.com */
+    .footer {
+      background: var(--gray-900);
+      border-top: 1px solid var(--glass-border);
+      padding: var(--space-xl) 0;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: auto;
+      z-index: 10;
+      position: relative;
+    }
+
+    .footer__inner {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+
+    .footer__logo-text {
+      font-size: 1.1rem;
+      font-weight: 800;
+      background: var(--gradient-brand);
+      -webkit-text-fill-color: transparent;
+      -webkit-background-clip: text;
+      background-clip: text;
+    }
+
+    .footer__links {
+      display: flex;
+      gap: var(--space-md);
+      margin: var(--space-xs) 0;
+    }
+
+    .footer__links a {
+      color: var(--text-muted);
+      transition: color var(--transition-fast);
+    }
+
+    .footer__links a:hover {
+      color: var(--text-primary);
+    }
+
+    .footer i.fa-heart {
+      color: #e25555;
+      animation: beat .25s infinite alternate;
+    }
+
+    @keyframes beat {
+      to { transform: scale(1.1); }
+    }
+
+    /* Language-dependent layouts */
+    body.lang-en {
+      direction: ltr;
+    }
+    
+    body.lang-en .quick-filters {
+      direction: ltr;
+    }
+    
+    body.lang-en .playlist-stats {
+      direction: ltr;
+    }
+
+    /* Responsive designs */
+    @media (max-width: 900px) {
+      .player-track-info {
+        width: 40%;
+      }
+      .player-right-panel {
+        width: 25%;
+      }
+      .volume-slider {
+        width: 60px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      :root {
+        --space-xl: 1rem;
+        --navbar-height: 70px;
+      }
+      
+      .hero__title {
+        font-size: 2rem;
+      }
+
+      .tracks-list {
+        margin-bottom: 140px; /* Space for dual-row player */
+      }
+
+      .track-card {
+        padding: var(--space-sm) var(--space-md);
+      }
+
+      .track-card__title {
+        font-size: 1.05rem;
+      }
+
+      /* Redesign Player for Mobile */
+      .player-inner {
+        flex-direction: column;
+        gap: var(--space-sm);
+        padding: 0 var(--space-md);
+      }
+
+      .player-track-info {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+      }
+
+      .player-controls {
+        width: 100%;
+      }
+
+      .player-right-panel {
+        display: none; /* Hide volume on mobile to save space */
+      }
+    }
+
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg-glow"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="https://oltani.com/" class="navbar__logo" target="_blank">
+        <span class="navbar__logo-text">OLTANI</span>
+        <span class="navbar__logo-sub" id="nav-sub">المصحف المرتل</span>
+      </a>
+      <div class="navbar__actions">
+        <button class="btn-lang" id="lang-toggle" onclick="toggleLanguage()">
+          <i class="fa-solid fa-globe"></i>
+          <span>English</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    
+    <!-- Hero Header -->
+    <section class="hero">
+      <div class="hero__badge" id="hero-badge">
+        <i class="fa-solid fa-microphone"></i>
+        <span>التلاوة المرتلة كاملة</span>
+      </div>
+      <h1 class="hero__title" id="hero-title">الشيخ محمد صديق المنشاوي</h1>
+      <div class="hero__subtitle" id="hero-subtitle">تلاوة عذبة برواية حفص عن عاصم</div>
+      <p class="hero__desc" id="hero-desc">
+        استمع وحمل السور المرتلة بجودة عالية بروابط مباشرة من خوادم الأرشيف. يمكنك التشغيل عبر المشغل الذكي في الأسفل، أو تنزيل المسارات الفردية مباشرة.
+      </p>
+    </section>
+
+    <!-- Search & Filters -->
+    <section class="search-container">
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="ابحث باسم السورة أو رقمها..." oninput="handleSearch()">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+      <div class="quick-filters">
+        <button class="filter-btn active" id="f-all" onclick="filterBySurah('all')">الكل</button>
+        <button class="filter-btn" onclick="filterBySurah('الفاتحة')">الفاتحة</button>
+        <button class="filter-btn" onclick="filterBySurah('البقرة')">البقرة</button>
+        <button class="filter-btn" onclick="filterBySurah('آل عمران')">آل عمران</button>
+        <button class="filter-btn" onclick="filterBySurah('النساء')">النساء</button>
+        <button class="filter-btn" onclick="filterBySurah('يس')">يس</button>
+        <button class="filter-btn" onclick="filterBySurah('الملك')">الملك</button>
+      </div>
+    </section>
+
+    <!-- Tracks Info Stats -->
+    <div class="playlist-stats">
+      <div>
+        <span id="stats-count">62</span> <span id="stats-tracks-txt">سورة ومقطع</span>
+      </div>
+      <div>
+        <span id="stats-total-time">30 ساعة</span> <span id="stats-time-txt">الإجمالي</span>
+      </div>
+    </div>
+
+    <!-- Tracks List Grid -->
+    <section class="tracks-list" id="tracks-list-container">
+      <!-- Tracks loaded by JS -->
+    </section>
+
+  </main>
+
+  <!-- Sticky Global Player -->
+  <div class="sticky-player" id="global-player">
+    <div class="player-progress" id="progress-container" onclick="seekAudio(event)">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+    
+    <div class="container player-inner">
+      <!-- Track Info -->
+      <div class="player-track-info">
+        <div class="player-track-icon" id="player-disc">
+          <i class="fa-solid fa-compact-disc"></i>
+        </div>
+        <div class="player-track-text">
+          <div class="player-track-title" id="player-track-title">اسم السورة</div>
+          <div class="player-track-desc" id="player-track-desc">الشيخ محمد صديق المنشاوي</div>
+        </div>
+      </div>
+      
+      <!-- Controls -->
+      <div class="player-controls">
+        <div class="control-buttons">
+          <button class="btn-control" id="player-loop" onclick="toggleLoop()" title="تكرار">
+            <i class="fa-solid fa-repeat"></i>
+          </button>
+          <button class="btn-control" onclick="playPrevious()" title="السابق">
+            <i class="fa-solid fa-backward-step"></i>
+          </button>
+          <button class="btn-control btn-play-pause" id="player-play-btn" onclick="togglePlay()" title="تشغيل / إيقاف">
+            <i class="fa-solid fa-play"></i>
+          </button>
+          <button class="btn-control" onclick="playNext()" title="التالي">
+            <i class="fa-solid fa-forward-step"></i>
+          </button>
+          <button class="btn-control" id="player-download-btn" onclick="downloadCurrent()" title="تحميل">
+            <i class="fa-solid fa-download"></i>
+          </button>
+        </div>
+        <div class="time-indicators">
+          <span id="time-current">00:00</span>
+          <span>/</span>
+          <span id="time-total">00:00</span>
+        </div>
+      </div>
+      
+      <!-- Volume -->
+      <div class="player-right-panel">
+        <div class="volume-container">
+          <button class="volume-btn" id="volume-icon" onclick="toggleMute()">
+            <i class="fa-solid fa-volume-high"></i>
+          </button>
+          <div class="volume-slider" id="volume-slider-container" onclick="setVolume(event)">
+            <div class="volume-bar" id="volume-bar-level"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__logo-text">OLTANI</div>
+      <div class="footer__links">
+        <a href="https://oltani.com/" target="_blank" id="footer-oltani">الرئيسية</a>
+        <a href="https://oltani.com/#services" target="_blank" id="footer-services">خدماتنا</a>
+        <a href="https://oltani.com/#contact" target="_blank" id="footer-contact">اتصل بنا</a>
+      </div>
+      <div>
+        <span id="footer-copyright">جميع الحقوق محفوظة &copy; 2026 أولتاني. تم التطوير بكل</span>
+        <i class="fa-solid fa-heart"></i>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Playlist data
+    const playlist = [
+  {
+    "track": "01",
+    "filename": "01_Al-Fatihah_1-7_and_Al-Baqarah_1-61.mp3",
+    "title_en": "Al-Fatihah (1-7) and Al-Baqarah (1-61)",
+    "title_ar": "سورة الفاتحة (1-7) و سورة البقرة (1-61)",
+    "duration_seconds": 1777.650068,
+    "duration_str": "29:37",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/01_Al-Fatihah_1-7_and_Al-Baqarah_1-61.mp3"
+  },
+  {
+    "track": "02",
+    "filename": "02_Al-Baqarah_62-112.mp3",
+    "title_en": "Al-Baqarah (62-112)",
+    "title_ar": "سورة البقرة (62-112)",
+    "duration_seconds": 1762.487438,
+    "duration_str": "29:22",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/02_Al-Baqarah_62-112.mp3"
+  },
+  {
+    "track": "03",
+    "filename": "03_Al-Baqarah_113-171.mp3",
+    "title_en": "Al-Baqarah (113-171)",
+    "title_ar": "سورة البقرة (113-171)",
+    "duration_seconds": 1810.692063,
+    "duration_str": "30:10",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/03_Al-Baqarah_113-171.mp3"
+  },
+  {
+    "track": "04",
+    "filename": "04_Al-Baqarah_172-217.mp3",
+    "title_en": "Al-Baqarah (172-217)",
+    "title_ar": "سورة البقرة (172-217)",
+    "duration_seconds": 1827.131791,
+    "duration_str": "30:27",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/04_Al-Baqarah_172-217.mp3"
+  },
+  {
+    "track": "05",
+    "filename": "05_Al-Baqarah_218-255.mp3",
+    "title_en": "Al-Baqarah (218-255)",
+    "title_ar": "سورة البقرة (218-255)",
+    "duration_seconds": 1740.498141,
+    "duration_str": "29:00",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/05_Al-Baqarah_218-255.mp3"
+  },
+  {
+    "track": "06",
+    "filename": "06_Al-Baqarah_256-286_and_Al-Imran_1-18.mp3",
+    "title_en": "Al-Baqarah (256-286) and Al-Imran (1-18)",
+    "title_ar": "سورة البقرة (256-286) و سورة آل عمران (1-18)",
+    "duration_seconds": 1804.283356,
+    "duration_str": "30:04",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/06_Al-Baqarah_256-286_and_Al-Imran_1-18.mp3"
+  },
+  {
+    "track": "07",
+    "filename": "07_Al-Imran_19-78.mp3",
+    "title_en": "Al-Imran (19-78)",
+    "title_ar": "سورة آل عمران (19-78)",
+    "duration_seconds": 1687.974603,
+    "duration_str": "28:07",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/07_Al-Imran_19-78.mp3"
+  },
+  {
+    "track": "08",
+    "filename": "08_Al-Imran_79-148.mp3",
+    "title_en": "Al-Imran (79-148)",
+    "title_ar": "سورة آل عمران (79-148)",
+    "duration_seconds": 1851.582404,
+    "duration_str": "30:51",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/08_Al-Imran_79-148.mp3"
+  },
+  {
+    "track": "09",
+    "filename": "09_Al-Imran_149-200_and_An-Nisa_1-6.mp3",
+    "title_en": "Al-Imran (149-200) and An-Nisa (1-6)",
+    "title_ar": "سورة آل عمران (149-200) و سورة النساء (1-6)",
+    "duration_seconds": 1709.453061,
+    "duration_str": "28:29",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/09_Al-Imran_149-200_and_An-Nisa_1-6.mp3"
+  },
+  {
+    "track": "10",
+    "filename": "10_An-Nisa_7-63.mp3",
+    "title_en": "An-Nisa (7-63)",
+    "title_ar": "سورة النساء (7-63)",
+    "duration_seconds": 1803.400998,
+    "duration_str": "30:03",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/10_An-Nisa_7-63.mp3"
+  },
+  {
+    "track": "11",
+    "filename": "11_An-Nisa_64-130.mp3",
+    "title_en": "An-Nisa (64-130)",
+    "title_ar": "سورة النساء (64-130)",
+    "duration_seconds": 1769.430204,
+    "duration_str": "29:29",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/11_An-Nisa_64-130.mp3"
+  },
+  {
+    "track": "12",
+    "filename": "12_An-Nisa_131_and_Al-Maidah_1-5.mp3",
+    "title_en": "An-Nisa 131 and Al-Maidah (1-5)",
+    "title_ar": "سورة النساء 131 و سورة المائدة (1-5)",
+    "duration_seconds": 1735.273651,
+    "duration_str": "28:55",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/12_An-Nisa_131_and_Al-Maidah_1-5.mp3"
+  },
+  {
+    "track": "13",
+    "filename": "13_Al-Maidah_6-53.mp3",
+    "title_en": "Al-Maidah (6-53)",
+    "title_ar": "سورة المائدة (6-53)",
+    "duration_seconds": 1796.89941,
+    "duration_str": "29:56",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/13_Al-Maidah_6-53.mp3"
+  },
+  {
+    "track": "14",
+    "filename": "14_Al-Maidah_54-111.mp3",
+    "title_en": "Al-Maidah (54-111)",
+    "title_ar": "سورة المائدة (54-111)",
+    "duration_seconds": 1792.719819,
+    "duration_str": "29:52",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/14_Al-Maidah_54-111.mp3"
+  },
+  {
+    "track": "15",
+    "filename": "15_Al-Maidah_112-120_and_Al-Anam_1-58.mp3",
+    "title_en": "Al-Maidah (112-120) and Al-Anam (1-58)",
+    "title_ar": "سورة المائدة (112-120) و سورة الأنعام (1-58)",
+    "duration_seconds": 1687.881723,
+    "duration_str": "28:07",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/15_Al-Maidah_112-120_and_Al-Anam_1-58.mp3"
+  },
+  {
+    "track": "16",
+    "filename": "16_Al-Anam_59-127.mp3",
+    "title_en": "Al-Anam (59-127)",
+    "title_ar": "سورة الأنعام (59-127)",
+    "duration_seconds": 1822.046621,
+    "duration_str": "30:22",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/16_Al-Anam_59-127.mp3"
+  },
+  {
+    "track": "17",
+    "filename": "17_Al-Anam_128-165_and_Al-Araf_1-35.mp3",
+    "title_en": "Al-Anam (128-165) and Al-Araf (1-35)",
+    "title_ar": "سورة الأنعام (128-165) و سورة الأعراف (1-35)",
+    "duration_seconds": 1753.199456,
+    "duration_str": "29:13",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/17_Al-Anam_128-165_and_Al-Araf_1-35.mp3"
+  },
+  {
+    "track": "18",
+    "filename": "18_Al-Araf_36-103.mp3",
+    "title_en": "Al-Araf (36-103)",
+    "title_ar": "سورة الأعراف (36-103)",
+    "duration_seconds": 1769.732063,
+    "duration_str": "29:29",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/18_Al-Araf_36-103.mp3"
+  },
+  {
+    "track": "19",
+    "filename": "19_Al-Araf_104-177.mp3",
+    "title_en": "Al-Araf (104-177)",
+    "title_ar": "سورة الأعراف (104-177)",
+    "duration_seconds": 1797.781769,
+    "duration_str": "29:57",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/19_Al-Araf_104-177.mp3"
+  },
+  {
+    "track": "20",
+    "filename": "20_Al-Araf_178-206_and_Al-Anfal_1-44.mp3",
+    "title_en": "Al-Araf (178-206) and Al-Anfal (1-44)",
+    "title_ar": "سورة الأعراف (178-206) و سورة الأنفال (1-44)",
+    "duration_seconds": 1659.808798,
+    "duration_str": "27:39",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/20_Al-Araf_178-206_and_Al-Anfal_1-44.mp3"
+  },
+  {
+    "track": "21",
+    "filename": "21_Al-Anfal_45-75_and_At-Tawbah_1-35.mp3",
+    "title_en": "Al-Anfal (45-75) and At-Tawbah (1-35)",
+    "title_ar": "سورة الأنفال (45-75) و سورة التوبة (1-35)",
+    "duration_seconds": 1809.136327,
+    "duration_str": "30:09",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/21_Al-Anfal_45-75_and_At-Tawbah_1-35.mp3"
+  },
+  {
+    "track": "22",
+    "filename": "22_At-Tawbah_36-103.mp3",
+    "title_en": "At-Tawbah (36-103)",
+    "title_ar": "سورة التوبة (36-103)",
+    "duration_seconds": 1784.523175,
+    "duration_str": "29:44",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/22_At-Tawbah_36-103.mp3"
+  },
+  {
+    "track": "23",
+    "filename": "23_At-Tawbah_104-129_and_Yunus_1-36.mp3",
+    "title_en": "At-Tawbah (104-129) and Yunus (1-36)",
+    "title_ar": "سورة التوبة (104-129) و سورة يونس (1-36)",
+    "duration_seconds": 1725.962449,
+    "duration_str": "28:45",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/23_At-Tawbah_104-129_and_Yunus_1-36.mp3"
+  },
+  {
+    "track": "24",
+    "filename": "24_Yunus_37-109_and_Hud_1-8.mp3",
+    "title_en": "Yunus (37-109) and Hud (1-8)",
+    "title_ar": "سورة يونس (37-109) و سورة هود (1-8)",
+    "duration_seconds": 1776.69805,
+    "duration_str": "29:36",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/24_Yunus_37-109_and_Hud_1-8.mp3"
+  },
+  {
+    "track": "25",
+    "filename": "25_Hud_9-83.mp3",
+    "title_en": "Hud (9-83)",
+    "title_ar": "سورة هود (9-83)",
+    "duration_seconds": 1814.012517,
+    "duration_str": "30:14",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/25_Hud_9-83.mp3"
+  },
+  {
+    "track": "26",
+    "filename": "26_Hud_84-123_and_Yusuf_1-35.mp3",
+    "title_en": "Hud (84-123) and Yusuf (1-35)",
+    "title_ar": "سورة هود (84-123) و سورة يوسف (1-35)",
+    "duration_seconds": 1636.913923,
+    "duration_str": "27:16",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/26_Hud_84-123_and_Yusuf_1-35.mp3"
+  },
+  {
+    "track": "27",
+    "filename": "27_Yusuf_36-101.mp3",
+    "title_en": "Yusuf (36-101)",
+    "title_ar": "سورة يوسف (36-101)",
+    "duration_seconds": 1688.253243,
+    "duration_str": "28:08",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/27_Yusuf_36-101.mp3"
+  },
+  {
+    "track": "28",
+    "filename": "28_Yusuf_102-111_and_Ar-Rad_and_Ibrahim_1-11.mp3",
+    "title_en": "Yusuf (102-111) and Ar-Rad and Ibrahim (1-11)",
+    "title_ar": "سورة يوسف (102-111) و سورة الرعد و سورة إبراهيم (1-11)",
+    "duration_seconds": 1690.319819,
+    "duration_str": "28:10",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/28_Yusuf_102-111_and_Ar-Rad_and_Ibrahim_1-11.mp3"
+  },
+  {
+    "track": "29",
+    "filename": "29_Ibrahim_12-52_and_Al-Hijr.mp3",
+    "title_en": "Ibrahim (12-52) and Al-Hijr",
+    "title_ar": "سورة إبراهيم (12-52) و سورة الحجر",
+    "duration_seconds": 1652.355193,
+    "duration_str": "27:32",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/29_Ibrahim_12-52_and_Al-Hijr.mp3"
+  },
+  {
+    "track": "30",
+    "filename": "30_An-Nahl_1-97.mp3",
+    "title_en": "An-Nahl (1-97)",
+    "title_ar": "سورة النحل (1-97)",
+    "duration_seconds": 1723.988753,
+    "duration_str": "28:43",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/30_An-Nahl_1-97.mp3"
+  },
+  {
+    "track": "31",
+    "filename": "31_An-Nahl_98-128_and_Al-Isra_1-81.mp3",
+    "title_en": "An-Nahl (98-128) and Al-Isra (1-81)",
+    "title_ar": "سورة النحل (98-128) و سورة الإسراء (1-81)",
+    "duration_seconds": 1873.014422,
+    "duration_str": "31:13",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/31_An-Nahl_98-128_and_Al-Isra_1-81.mp3"
+  },
+  {
+    "track": "32",
+    "filename": "32_Al-Isra_82-111_and_Al-Kahf_1-57.mp3",
+    "title_en": "Al-Isra (82-111) and Al-Kahf (1-57)",
+    "title_ar": "سورة الإسراء (82-111) و سورة الكهف (1-57)",
+    "duration_seconds": 1794.205896,
+    "duration_str": "29:54",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/32_Al-Isra_82-111_and_Al-Kahf_1-57.mp3"
+  },
+  {
+    "track": "33",
+    "filename": "33_Al-Kahf_58-110_and_Maryam_1-75.mp3",
+    "title_en": "Al-Kahf (58-110) and Maryam (1-75)",
+    "title_ar": "سورة الكهف (58-110) و سورة مريم (1-75)",
+    "duration_seconds": 1816.497052,
+    "duration_str": "30:16",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/33_Al-Kahf_58-110_and_Maryam_1-75.mp3"
+  },
+  {
+    "track": "34",
+    "filename": "34_Maryam_76-98_and_Ta-Ha_1-128.mp3",
+    "title_en": "Maryam (76-98) and Ta-Ha (1-128)",
+    "title_ar": "سورة مريم (76-98) و سورة طه (1-128)",
+    "duration_seconds": 1662.525533,
+    "duration_str": "27:42",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/34_Maryam_76-98_and_Ta-Ha_1-128.mp3"
+  },
+  {
+    "track": "35",
+    "filename": "35_Ta-Ha_129-135_and_Al-Anbiya_1-112.mp3",
+    "title_en": "Ta-Ha (129-135) and Al-Anbiya (1-112)",
+    "title_ar": "سورة طه (129-135) و سورة الأنبياء (1-112)",
+    "duration_seconds": 1851.187664,
+    "duration_str": "30:51",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/35_Ta-Ha_129-135_and_Al-Anbiya_1-112.mp3"
+  },
+  {
+    "track": "36",
+    "filename": "36_Al-Hajj_1-78.mp3",
+    "title_en": "Al-Hajj (1-78)",
+    "title_ar": "سورة الحج (1-78)",
+    "duration_seconds": 1652.192653,
+    "duration_str": "27:32",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/36_Al-Hajj_1-78.mp3"
+  },
+  {
+    "track": "37",
+    "filename": "37_Al-Muminun_1-118_and_An-Nur_1-20.mp3",
+    "title_en": "Al-Muminun (1-118) and An-Nur (1-20)",
+    "title_ar": "سورة المؤمنون (1-118) و سورة النور (1-20)",
+    "duration_seconds": 1783.849796,
+    "duration_str": "29:43",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/37_Al-Muminun_1-118_and_An-Nur_1-20.mp3"
+  },
+  {
+    "track": "38",
+    "filename": "38_An-Nur_21-64_and_Al-Furqan_1-20.mp3",
+    "title_en": "An-Nur (21-64) and Al-Furqan (1-20)",
+    "title_ar": "سورة النور (21-64) و سورة الفرقان (1-20)",
+    "duration_seconds": 1711.287438,
+    "duration_str": "28:31",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/38_An-Nur_21-64_and_Al-Furqan_1-20.mp3"
+  },
+  {
+    "track": "39",
+    "filename": "39_Al-Furqan_21-77_and_Ash-Shuara_1-140.mp3",
+    "title_en": "Al-Furqan (21-77) and Ash-Shuara (1-140)",
+    "title_ar": "سورة الفرقان (21-77) و سورة الشعراء (1-140)",
+    "duration_seconds": 1740.405261,
+    "duration_str": "29:00",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/39_Al-Furqan_21-77_and_Ash-Shuara_1-140.mp3"
+  },
+  {
+    "track": "40",
+    "filename": "40_Ash-Shuara_141-227_and_An-Naml_1-64.mp3",
+    "title_en": "Ash-Shuara (141-227) and An-Naml (1-64)",
+    "title_ar": "سورة الشعراء (141-227) و سورة النمل (1-64)",
+    "duration_seconds": 1661.225215,
+    "duration_str": "27:41",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/40_Ash-Shuara_141-227_and_An-Naml_1-64.mp3"
+  },
+  {
+    "track": "41",
+    "filename": "41_An-Naml_65-93_and_Al-Qasas_1-70.mp3",
+    "title_en": "An-Naml (65-93) and Al-Qasas (1-70)",
+    "title_ar": "سورة النمل (65-93) و سورة القصص (1-70)",
+    "duration_seconds": 1762.394558,
+    "duration_str": "29:22",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/41_An-Naml_65-93_and_Al-Qasas_1-70.mp3"
+  },
+  {
+    "track": "42",
+    "filename": "42_Al-Qasas_71-88_and_Al-Ankabut_and_Ar-Rum_1-11.mp3",
+    "title_en": "Al-Qasas (71-88) and Al-Ankabut and Ar-Rum (1-11)",
+    "title_ar": "سورة القصص (71-88) و سورة العنكبوت و سورة الروم (1-11)",
+    "duration_seconds": 1805.351474,
+    "duration_str": "30:05",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/42_Al-Qasas_71-88_and_Al-Ankabut_and_Ar-Rum_1-11.mp3"
+  },
+  {
+    "track": "43",
+    "filename": "43_Ar-Rum_12-60_and_Luqman_and_As-Sajdah_1-22.mp3",
+    "title_en": "Ar-Rum (12-60) and Luqman and As-Sajdah (1-22)",
+    "title_ar": "سورة الروم (12-60) و سورة لقمان و سورة السجدة (1-22)",
+    "duration_seconds": 1824.693696,
+    "duration_str": "30:24",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/43_Ar-Rum_12-60_and_Luqman_and_As-Sajdah_1-22.mp3"
+  },
+  {
+    "track": "44",
+    "filename": "44_As-Sajdah_23-30_and_Al-Ahzab_1-73.mp3",
+    "title_en": "As-Sajdah (23-30) and Al-Ahzab (1-73)",
+    "title_ar": "سورة السجدة (23-30) و سورة الأحزاب (1-73)",
+    "duration_seconds": 1766.876009,
+    "duration_str": "29:26",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/44_As-Sajdah_23-30_and_Al-Ahzab_1-73.mp3"
+  },
+  {
+    "track": "45",
+    "filename": "45_Saba_1-54_and_Fatir_1-37.mp3",
+    "title_en": "Saba (1-54) and Fatir (1-37)",
+    "title_ar": "سورة سبأ (1-54) و سورة فاطر (1-37)",
+    "duration_seconds": 1823.741678,
+    "duration_str": "30:23",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/45_Saba_1-54_and_Fatir_1-37.mp3"
+  },
+  {
+    "track": "46",
+    "filename": "46_Fatir_37-45_and_Ya-Sin_and_As-Saffat_1-74.mp3",
+    "title_en": "Fatir (37-45) and Ya-Sin and As-Saffat (1-74)",
+    "title_ar": "سورة فاطر (37-45) و سورة يس و سورة الصافات (1-74)",
+    "duration_seconds": 1712.471655,
+    "duration_str": "28:32",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/46_Fatir_37-45_and_Ya-Sin_and_As-Saffat_1-74.mp3"
+  },
+  {
+    "track": "47",
+    "filename": "47_As-Saffat_75-182_and_Sad_1-88.mp3",
+    "title_en": "As-Saffat (75-182) and Sad (1-88)",
+    "title_ar": "سورة الصافات (75-182) و سورة ص (1-88)",
+    "duration_seconds": 1668.98068,
+    "duration_str": "27:48",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/47_As-Saffat_75-182_and_Sad_1-88.mp3"
+  },
+  {
+    "track": "48",
+    "filename": "48_Az-Zumar_1-75_and_Ghafir_1-22.mp3",
+    "title_en": "Az-Zumar (1-75) and Ghafir (1-22)",
+    "title_ar": "سورة الزمر (1-75) و سورة غافر (1-22)",
+    "duration_seconds": 1752.595737,
+    "duration_str": "29:12",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/48_Az-Zumar_1-75_and_Ghafir_1-22.mp3"
+  },
+  {
+    "track": "49",
+    "filename": "49_Ghafir_23-85_and_Fussilat_1-38.mp3",
+    "title_en": "Ghafir (23-85) and Fussilat (1-38)",
+    "title_ar": "سورة غافر (23-85) و سورة فصلت (1-38)",
+    "duration_seconds": 1787.773968,
+    "duration_str": "29:47",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/49_Ghafir_23-85_and_Fussilat_1-38.mp3"
+  },
+  {
+    "track": "50",
+    "filename": "50_Fussilat_39-54_and_Ash-Shura_and_Az-Zukhruf_1-35.mp3",
+    "title_en": "Fussilat (39-54) and Ash-Shura and Az-Zukhruf (1-35)",
+    "title_ar": "سورة فصلت (39-54) و سورة الشورى و سورة الزخرف (1-35)",
+    "duration_seconds": 1824.531156,
+    "duration_str": "30:24",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/50_Fussilat_39-54_and_Ash-Shura_and_Az-Zukhruf_1-35.mp3"
+  },
+  {
+    "track": "51",
+    "filename": "51_Az-Zukhruf_36-89_and_Ad-Dukhan_and_Al-Jathiyah_and_Al-Ahqaf_1-14.mp3",
+    "title_en": "Az-Zukhruf (36-89) and Ad-Dukhan and Al-Jathiyah and Al-Ahqaf (1-14)",
+    "title_ar": "سورة الزخرف (36-89) و سورة الدخان و سورة الجاثية و سورة الأحقاف (1-14)",
+    "duration_seconds": 1801.729161,
+    "duration_str": "30:01",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/51_Az-Zukhruf_36-89_and_Ad-Dukhan_and_Al-Jathiyah_and_Al-Ahqaf_1-14.mp3"
+  },
+  {
+    "track": "52",
+    "filename": "52_Al-Ahqaf_15-35_and_Muhammad_and_Al-Fath_1-29.mp3",
+    "title_en": "Al-Ahqaf (15-35) and Muhammad and Al-Fath (1-29)",
+    "title_ar": "سورة الأحقاف (15-35) و سورة محمد و سورة الفتح (1-29)",
+    "duration_seconds": 1881.187846,
+    "duration_str": "31:21",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/52_Al-Ahqaf_15-35_and_Muhammad_and_Al-Fath_1-29.mp3"
+  },
+  {
+    "track": "53",
+    "filename": "53_Al-Hujurat_1-18_and_Qaf_and_Adh-Dhariyat_and_At-Tur_and_An-Najm_1-30.mp3",
+    "title_en": "Al-Hujurat (1-18) and Qaf and Adh-Dhariyat and At-Tur and An-Najm (1-30)",
+    "title_ar": "سورة الحجرات (1-18) و سورة ق و سورة الذاريات و سورة الطور و سورة النجم (1-30)",
+    "duration_seconds": 1860.638186,
+    "duration_str": "31:00",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/53_Al-Hujurat_1-18_and_Qaf_and_Adh-Dhariyat_and_At-Tur_and_An-Najm_1-30.mp3"
+  },
+  {
+    "track": "54",
+    "filename": "54_An-Najm_31-62_and_Al-Qamar_and_Ar-Rahman_and_Al-Waqiah_1-74.mp3",
+    "title_en": "An-Najm (31-62) and Al-Qamar and Ar-Rahman and Al-Waqiah (1-74)",
+    "title_ar": "سورة النجم (31-62) و سورة القمر و سورة الرحمن و سورة الواقعة (1-74)",
+    "duration_seconds": 1857.085533,
+    "duration_str": "30:57",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/54_An-Najm_31-62_and_Al-Qamar_and_Ar-Rahman_and_Al-Waqiah_1-74.mp3"
+  },
+  {
+    "track": "55",
+    "filename": "55_Al-Waqiah_75-96_and_Al-Hadid_and_Al-Mujadilah_and_Al-Hashr_1-7.mp3",
+    "title_en": "Al-Waqiah (75-96) and Al-Hadid and Al-Mujadilah and Al-Hashr (1-7)",
+    "title_ar": "سورة الواقعة (75-96) و سورة الحديد و سورة المجادلة و سورة الحشر (1-7)",
+    "duration_seconds": 1819.097687,
+    "duration_str": "30:19",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/55_Al-Waqiah_75-96_and_Al-Hadid_and_Al-Mujadilah_and_Al-Hashr_1-7.mp3"
+  },
+  {
+    "track": "56",
+    "filename": "56_Al-Hashr_8-24_and_Al-Mumtahanah_and_As-Saff_and_Al-Jumuah_and_Al-Munafiqun.mp3",
+    "title_en": "Al-Hashr (8-24) and Al-Mumtahanah and As-Saff and Al-Jumuah and Al-Munafiqun",
+    "title_ar": "سورة الحشر (8-24) و سورة الممتحنة و سورة الصف و سورة الجمعة و سورة المنافقون",
+    "duration_seconds": 1781.71356,
+    "duration_str": "29:41",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/56_Al-Hashr_8-24_and_Al-Mumtahanah_and_As-Saff_and_Al-Jumuah_and_Al-Munafiqun.mp3"
+  },
+  {
+    "track": "57",
+    "filename": "57_At-Taghabun_1-18_and_At-Talaq_and_At-Tahrim_and_Al-Mulk_and_Al-Qalam_1-33.mp3",
+    "title_en": "At-Taghabun (1-18) and At-Talaq and At-Tahrim and Al-Mulk and Al-Qalam (1-33)",
+    "title_ar": "سورة التغابن (1-18) و سورة الطلاق و سورة التحريم و سورة الملك و سورة القلم (1-33)",
+    "duration_seconds": 1780.482902,
+    "duration_str": "29:40",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/57_At-Taghabun_1-18_and_At-Talaq_and_At-Tahrim_and_Al-Mulk_and_Al-Qalam_1-33.mp3"
+  },
+  {
+    "track": "58",
+    "filename": "58_Al-Qalam_34-52_and_Al-Haqqah_and_Al-Maarij_and_Nuh_and_Al-Jinn.mp3",
+    "title_en": "Al-Qalam (34-52) and Al-Haqqah and Al-Maarij and Nuh and Al-Jinn",
+    "title_ar": "سورة القلم (34-52) و سورة الحاقة و سورة المعارج و سورة نوح و سورة الجن",
+    "duration_seconds": 1759.097324,
+    "duration_str": "29:19",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/58_Al-Qalam_34-52_and_Al-Haqqah_and_Al-Maarij_and_Nuh_and_Al-Jinn.mp3"
+  },
+  {
+    "track": "59",
+    "filename": "59_Al-Muzzammil_19-20_and_Al-Muddaththir_and_Al-Qiyamah_and_Al-Insan_and_Al-Mursalat.mp3",
+    "title_en": "Al-Muzzammil (19-20) and Al-Muddaththir and Al-Qiyamah and Al-Insan and Al-Mursalat",
+    "title_ar": "سورة المزمل (19-20) و سورة المدثر و سورة القيامة و سورة الإنسان و سورة المرسلات",
+    "duration_seconds": 1702.440635,
+    "duration_str": "28:22",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/59_Al-Muzzammil_19-20_and_Al-Muddaththir_and_Al-Qiyamah_and_Al-Insan_and_Al-Mursalat.mp3"
+  },
+  {
+    "track": "60",
+    "filename": "60_An-Naziat_and_Abasa_and_At-Takwir_and_Al-Infitar_and_Al-Mutaffifin_and_Al-Inshiqaq.mp3",
+    "title_en": "An-Naziat and Abasa and At-Takwir and Al-Infitar and Al-Mutaffifin and Al-Inshiqaq",
+    "title_ar": "سورة النازعات و سورة عبس و سورة التكوير و سورة الانفطار و سورة المطففين و سورة الانشقاق",
+    "duration_seconds": 1661.294875,
+    "duration_str": "27:41",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/60_An-Naziat_and_Abasa_and_At-Takwir_and_Al-Infitar_and_Al-Mutaffifin_and_Al-Inshiqaq.mp3"
+  },
+  {
+    "track": "61",
+    "filename": "61_Al-Ghashiyah_to_An-Nas_and_Dua.mp3",
+    "title_en": "Al-Ghashiyah to An-Nas and Dua",
+    "title_ar": "سورة الغاشية إلى سورة الناس و Dua",
+    "duration_seconds": 2019.091156,
+    "duration_str": "33:39",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/61_Al-Ghashiyah_to_An-Nas_and_Dua.mp3"
+  },
+  {
+    "track": "62",
+    "filename": "Maryam_1-98_to_Ta-Ha_1-16.mp3",
+    "title_en": "Maryam (1-98) to Ta-Ha (1-16)",
+    "title_ar": "سورة مريم (1-98) إلى سورة طه (1-16)",
+    "duration_seconds": 1275.216689,
+    "duration_str": "21:15",
+    "url": "https://archive.org/download/minshawi-murattal-soundcloud-hdjf8gjzgp7v/Maryam_1-98_to_Ta-Ha_1-16.mp3"
+  }
+];
+
+    // Dictionary for translations
+    const i18n = {
+      ar: {
+        title: "المصحف المرتل — الشيخ محمد صديق المنشاوي | OLTANI",
+        navSub: "المصحف المرتل",
+        heroBadge: "التلاوة المرتلة كاملاً",
+        heroTitle: "الشيخ محمد صديق المنشاوي",
+        heroSubtitle: "تلاوة عذبة برواية حفص عن عاصم",
+        heroDesc: "استمع وحمل السور المرتلة بجودة عالية بروابط مباشرة من خوادم الأرشيف. يمكنك التشغيل عبر المشغل الذكي في الأسفل، أو تنزيل المسارات الفردية مباشرة.",
+        searchPlaceholder: "ابحث باسم السورة أو رقمها...",
+        statsTracks: "سورة ومقطع",
+        statsTime: "الإجمالي",
+        statsHour: "ساعة",
+        all: "الكل",
+        loop: "تكرار",
+        play: "تشغيل",
+        download: "تحميل",
+        duration: "المدة:",
+        track: "المسار",
+        footerOltani: "الرئيسية",
+        footerServices: "خدماتنا",
+        footerContact: "اتصل بنا",
+        footerCopyright: "جميع الحقوق محفوظة &copy; 2026 أولتاني. تم التطوير بكل"
+      },
+      en: {
+        title: "Murattal Quran — Sheikh Al-Minshawi | OLTANI",
+        navSub: "Murattal Quran",
+        heroBadge: "Complete Murattal Recitation",
+        heroTitle: "Sheikh Al-Minshawi",
+        heroSubtitle: "Sweet Recitation according to Hafs from Asim",
+        heroDesc: "Listen to and download high-quality recited Surahs directly from the archive servers. Play through the smart player below or download individual tracks.",
+        searchPlaceholder: "Search surah name or track number...",
+        statsTracks: "Surahs & tracks",
+        statsTime: "Total Duration",
+        statsHour: "hours",
+        all: "All",
+        loop: "Loop",
+        play: "Play",
+        download: "Download",
+        duration: "Duration:",
+        track: "Track",
+        footerOltani: "Home",
+        footerServices: "Our Services",
+        footerContact: "Contact Us",
+        footerCopyright: "All rights reserved &copy; 2026 OLTANI. Developed with"
+      }
+    };
+
+    let currentLang = 'ar';
+    let currentTrackIndex = -1;
+    let isPlaying = false;
+    let isLooping = false;
+    let isMuted = false;
+    let lastVolume = 0.8;
+    
+    const audio = new Audio();
+    audio.volume = lastVolume;
+
+    // DOM Elements
+    const tracksContainer = document.getElementById('tracks-list-container');
+    const searchInput = document.getElementById('search-input');
+    const player = document.getElementById('global-player');
+    const progressBar = document.getElementById('progress-bar');
+    const timeCurrent = document.getElementById('time-current');
+    const timeTotal = document.getElementById('time-total');
+    const playBtn = document.getElementById('player-play-btn');
+    const loopBtn = document.getElementById('player-loop');
+    const playerTrackTitle = document.getElementById('player-track-title');
+    const playerTrackDesc = document.getElementById('player-track-desc');
+    const playerDisc = document.getElementById('player-disc');
+    const volumeBar = document.getElementById('volume-bar-level');
+    const volumeIcon = document.getElementById('volume-icon');
+
+    // Initialize Page
+    window.addEventListener('DOMContentLoaded', () => {
+      renderTracks(playlist);
+      calculateStats(playlist);
+      setupAudioListeners();
+    });
+
+    function calculateStats(list) {
+      let totalSecs = list.reduce((sum, item) => sum + item.duration_seconds, 0);
+      let hours = Math.round(totalSecs / 3600);
+      document.getElementById('stats-count').innerText = list.length;
+      document.getElementById('stats-total-time').innerText = `${hours} ${currentLang === 'ar' ? 'ساعة' : 'hours'}`;
+    }
+
+    // Setup Audio Listeners
+    function setupAudioListeners() {
+      audio.addEventListener('timeupdate', () => {
+        if (audio.duration) {
+          const pct = (audio.currentTime / audio.duration) * 100;
+          progressBar.style.width = pct + '%';
+          timeCurrent.innerText = formatTime(audio.currentTime);
+        }
+      });
+
+      audio.addEventListener('loadedmetadata', () => {
+        timeTotal.innerText = formatTime(audio.duration);
+      });
+
+      audio.addEventListener('ended', () => {
+        if (isLooping) {
+          audio.currentTime = 0;
+          audio.play();
+        } else {
+          playNext();
+        }
+      });
+    }
+
+    function formatTime(seconds) {
+      const mins = Math.floor(seconds / 60);
+      const secs = Math.floor(seconds % 60);
+      return `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+    }
+
+    // Render Tracks
+    function renderTracks(list) {
+      tracksContainer.innerHTML = '';
+      if (list.length === 0) {
+        tracksContainer.innerHTML = `<div style="text-align: center; color: var(--text-muted); padding: 2rem;">No surahs found | لا توجد نتائج مطابقة</div>`;
+        return;
+      }
+
+      list.forEach((track) => {
+        const index = playlist.findIndex(t => t.track === track.track);
+        const card = document.createElement('div');
+        card.className = `track-card ${index === currentTrackIndex ? 'active' : ''}`;
+        card.id = `track-${index}`;
+        card.setAttribute('onclick', `selectTrack(${index})`);
+
+        const isRTL = currentLang === 'ar';
+        const title = isRTL ? track.title_ar : track.title_en;
+        const durText = isRTL ? 'المدة:' : 'Duration:';
+        const trackText = isRTL ? 'المقطع:' : 'Track:';
+
+        card.innerHTML = `
+          <div class="track-card__left">
+            <div class="track-card__number">${track.track}</div>
+            <div class="track-card__info">
+              <div class="track-card__title">${title}</div>
+              <div class="track-card__meta">
+                <span><i class="fa-solid fa-clock"></i> ${durText} ${track.duration_str}</span>
+                <span><i class="fa-solid fa-volume-low"></i> ${trackText} ${track.track}</span>
+              </div>
+            </div>
+          </div>
+          <div class="track-card__right" onclick="event.stopPropagation()">
+            <button class="btn-action btn-play-card" onclick="selectTrack(${index})" title="${isRTL ? 'تشغيل' : 'Play'}">
+              <i class="fa-solid ${index === currentTrackIndex && isPlaying ? 'fa-pause' : 'fa-play'}"></i>
+            </button>
+            <a class="btn-action" href="${track.url}" target="_blank" download title="${isRTL ? 'تحميل مباشر' : 'Direct Download'}">
+              <i class="fa-solid fa-download"></i>
+            </a>
+          </div>
+        `;
+        tracksContainer.appendChild(card);
+      });
+    }
+
+    // Playback Logic
+    function selectTrack(index) {
+      if (index === currentTrackIndex) {
+        togglePlay();
+        return;
+      }
+
+      // Deactivate previous active card
+      if (currentTrackIndex !== -1) {
+        const prevCard = document.getElementById(`track-${currentTrackIndex}`);
+        if (prevCard) {
+          prevCard.classList.remove('active');
+          const prevIcon = prevCard.querySelector('.btn-play-card i');
+          if (prevIcon) prevIcon.className = 'fa-solid fa-play';
+        }
+      }
+
+      currentTrackIndex = index;
+      const track = playlist[currentTrackIndex];
+      audio.src = track.url;
+      
+      // Update UI
+      const activeCard = document.getElementById(`track-${currentTrackIndex}`);
+      if (activeCard) {
+        activeCard.classList.add('active');
+        const activeIcon = activeCard.querySelector('.btn-play-card i');
+        if (activeIcon) activeIcon.className = 'fa-solid fa-pause';
+      }
+
+      playerTrackTitle.innerText = currentLang === 'ar' ? track.title_ar : track.title_en;
+      player.classList.add('visible');
+      playerDisc.classList.add('playing');
+      
+      audio.play();
+      isPlaying = true;
+      playBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+    }
+
+    function togglePlay() {
+      if (currentTrackIndex === -1) {
+        if (playlist.length > 0) selectTrack(0);
+        return;
+      }
+
+      const activeCard = document.getElementById(`track-${currentTrackIndex}`);
+      const activeIcon = activeCard ? activeCard.querySelector('.btn-play-card i') : null;
+
+      if (isPlaying) {
+        audio.pause();
+        isPlaying = false;
+        playBtn.innerHTML = '<i class="fa-solid fa-play"></i>';
+        playerDisc.classList.remove('playing');
+        if (activeIcon) activeIcon.className = 'fa-solid fa-play';
+      } else {
+        audio.play();
+        isPlaying = true;
+        playBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+        playerDisc.classList.add('playing');
+        if (activeIcon) activeIcon.className = 'fa-solid fa-pause';
+      }
+    }
+
+    function playNext() {
+      if (playlist.length === 0) return;
+      let nextIndex = currentTrackIndex + 1;
+      if (nextIndex >= playlist.length) nextIndex = 0;
+      selectTrack(nextIndex);
+    }
+
+    function playPrevious() {
+      if (playlist.length === 0) return;
+      let prevIndex = currentTrackIndex - 1;
+      if (prevIndex < 0) prevIndex = playlist.length - 1;
+      selectTrack(prevIndex);
+    }
+
+    function toggleLoop() {
+      isLooping = !isLooping;
+      loopBtn.classList.toggle('active', isLooping);
+    }
+
+    function downloadCurrent() {
+      if (currentTrackIndex !== -1) {
+        window.open(playlist[currentTrackIndex].url, '_blank');
+      }
+    }
+
+    function seekAudio(event) {
+      const rect = document.getElementById('progress-container').getBoundingClientRect();
+      const clickX = event.clientX - rect.left;
+      const width = rect.width;
+      const percentage = clickX / width;
+      if (audio.duration) {
+        audio.currentTime = percentage * audio.duration;
+      }
+    }
+
+    // Volume Logic
+    function setVolume(event) {
+      const rect = document.getElementById('volume-slider-container').getBoundingClientRect();
+      let clickX = event.clientX - rect.left;
+      // Handle direction-based layout
+      if (document.body.dir === 'rtl') {
+        clickX = rect.width - clickX;
+      }
+      const pct = Math.max(0, Math.min(1, clickX / rect.width));
+      audio.volume = pct;
+      volumeBar.style.width = (pct * 100) + '%';
+      lastVolume = pct;
+      isMuted = false;
+      updateVolumeIcon(pct);
+    }
+
+    function toggleMute() {
+      if (isMuted) {
+        audio.volume = lastVolume;
+        volumeBar.style.width = (lastVolume * 100) + '%';
+        isMuted = false;
+        updateVolumeIcon(lastVolume);
+      } else {
+        audio.volume = 0;
+        volumeBar.style.width = '0%';
+        isMuted = true;
+        volumeIcon.innerHTML = '<i class="fa-solid fa-volume-xmark"></i>';
+      }
+    }
+
+    function updateVolumeIcon(vol) {
+      if (vol === 0) {
+        volumeIcon.innerHTML = '<i class="fa-solid fa-volume-xmark"></i>';
+      } else if (vol < 0.4) {
+        volumeIcon.innerHTML = '<i class="fa-solid fa-volume-low"></i>';
+      } else {
+        volumeIcon.innerHTML = '<i class="fa-solid fa-volume-high"></i>';
+      }
+    }
+
+    // Search and Filtering
+    function handleSearch() {
+      const query = searchInput.value.trim().toLowerCase();
+      document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+      document.getElementById('f-all').classList.add('active');
+
+      const filtered = playlist.filter(t => {
+        return t.title_en.toLowerCase().includes(query) ||
+               t.title_ar.includes(query) ||
+               t.track.toString().includes(query);
+      });
+      renderTracks(filtered);
+    }
+
+    function filterBySurah(surah) {
+      document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+      searchInput.value = '';
+
+      if (surah === 'all') {
+        renderTracks(playlist);
+      } else {
+        const filtered = playlist.filter(t => t.title_ar.includes(surah) || t.title_en.includes(surah));
+        renderTracks(filtered);
+      }
+    }
+
+    // Language Toggle
+    function toggleLanguage() {
+      currentLang = currentLang === 'ar' ? 'en' : 'ar';
+      
+      const isRTL = currentLang === 'ar';
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = isRTL ? 'rtl' : 'ltr';
+      document.body.dir = isRTL ? 'rtl' : 'ltr';
+      document.body.className = isRTL ? '' : 'lang-en';
+
+      // Update Labels
+      const dict = i18n[currentLang];
+      document.title = dict.title;
+      document.getElementById('nav-sub').innerText = dict.navSub;
+      document.getElementById('hero-badge').querySelector('span').innerText = dict.heroBadge;
+      document.getElementById('hero-title').innerText = dict.heroTitle;
+      document.getElementById('hero-subtitle').innerText = dict.heroSubtitle;
+      document.getElementById('hero-desc').innerText = dict.heroDesc;
+      document.getElementById('search-input').placeholder = dict.searchPlaceholder;
+      document.getElementById('stats-tracks-txt').innerText = dict.statsTracks;
+      document.getElementById('stats-time-txt').innerText = dict.statsTime;
+      document.getElementById('f-all').innerText = dict.all;
+      document.getElementById('player-loop').title = dict.loop;
+      document.getElementById('player-download-btn').title = dict.download;
+      document.getElementById('footer-oltani').innerText = dict.footerOltani;
+      document.getElementById('footer-services').innerText = dict.footerServices;
+      document.getElementById('footer-contact').innerText = dict.footerContact;
+      document.getElementById('footer-copyright').innerHTML = dict.footerCopyright;
+
+      document.getElementById('lang-toggle').querySelector('span').innerText = currentLang === 'ar' ? 'English' : 'العربية';
+
+      // Re-calculate Stats
+      calculateStats(playlist);
+
+      // Re-render tracks with new language titles
+      handleSearch();
+      
+      // Update player panel text if playing
+      if (currentTrackIndex !== -1) {
+        const track = playlist[currentTrackIndex];
+        playerTrackTitle.innerText = currentLang === 'ar' ? track.title_ar : track.title_en;
+      }
+    }
+  </script>
+</body>
+</html>
